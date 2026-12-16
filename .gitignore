@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.db
+.pytest_cache/
+.coverage
+htmlcov/
+.env.*
+!.env.example
+*.db-*
+.ruff_cache/
+*.pyc
+Dockerfile.cloud
